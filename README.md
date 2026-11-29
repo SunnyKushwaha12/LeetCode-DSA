@@ -35,6 +35,7 @@
 | [0073-set-matrix-zeroes](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0079-word-search) |
 | [0486-predict-the-winner](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0486-predict-the-winner) |
+| [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0877-stone-game](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0877-stone-game) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
 ## Hash Table
@@ -42,6 +43,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0073-set-matrix-zeroes](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
+| [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
 ## Matrix
 |  |
@@ -56,6 +58,7 @@
 | [0079-word-search](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0093-restore-ip-addresses) |
 | [0282-expression-add-operators](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0282-expression-add-operators) |
+| [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0784-letter-case-permutation](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0784-letter-case-permutation) |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
@@ -78,6 +81,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0779-k-th-symbol-in-grammar](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0779-k-th-symbol-in-grammar) |
 | [0784-letter-case-permutation](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0784-letter-case-permutation) |
 ## Breadth-First Search
