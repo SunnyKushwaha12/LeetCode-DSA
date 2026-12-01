@@ -23,6 +23,7 @@
 | [0241-different-ways-to-add-parentheses](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0282-expression-add-operators](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0282-expression-add-operators) |
 | [0784-letter-case-permutation](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0784-letter-case-permutation) |
+| [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
 ## Stack
 |  |
@@ -44,6 +45,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0073-set-matrix-zeroes](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
+| [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
 ## Matrix
 |  |
@@ -61,6 +63,7 @@
 | [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0784-letter-case-permutation](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0784-letter-case-permutation) |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0967-numbers-with-same-consecutive-differences) |
+| [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
 ## Algorithm X
 |  |
