@@ -25,10 +25,12 @@
 | [0784-letter-case-permutation](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0784-letter-case-permutation) |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Stack
 |  |
 | ------- |
 | [0227-basic-calculator-ii](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0227-basic-calculator-ii) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Array
 |  |
 | ------- |
@@ -65,6 +67,7 @@
 | [0967-numbers-with-same-consecutive-differences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Algorithm X
 |  |
 | ------- |
@@ -124,6 +127,10 @@
 |  |
 | ------- |
 | [1291-sequential-digits](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1291-sequential-digits) |
+## Greedy
+|  |
+| ------- |
+| [2375-construct-smallest-number-from-di-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2375-construct-smallest-number-from-di-string) |
 <!---LeetCode Topics End-->
 
 ## About
