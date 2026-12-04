@@ -38,6 +38,7 @@
 | [0051-n-queens](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0051-n-queens) |
 | [0073-set-matrix-zeroes](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0079-word-search) |
+| [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
 | [0486-predict-the-winner](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0486-predict-the-winner) |
 | [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0877-stone-game](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0877-stone-game) |
@@ -64,6 +65,7 @@
 | [0079-word-search](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0093-restore-ip-addresses) |
 | [0282-expression-add-operators](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0282-expression-add-operators) |
+| [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
 | [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0784-letter-case-permutation](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0784-letter-case-permutation) |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0967-numbers-with-same-consecutive-differences) |
@@ -90,6 +92,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
 | [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0779-k-th-symbol-in-grammar](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0779-k-th-symbol-in-grammar) |
 | [0784-letter-case-permutation](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0784-letter-case-permutation) |
@@ -102,6 +105,7 @@
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0241-different-ways-to-add-parentheses) |
+| [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
 | [0486-predict-the-winner](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0877-stone-game) |
 ## Memoization
@@ -135,6 +139,10 @@
 |  |
 | ------- |
 | [2375-construct-smallest-number-from-di-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2375-construct-smallest-number-from-di-string) |
+## Bitmask
+|  |
+| ------- |
+| [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
 <!---LeetCode Topics End-->
 
 ## About
