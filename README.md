@@ -27,6 +27,7 @@
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2375-construct-smallest-number-from-di-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -143,6 +144,10 @@
 |  |
 | ------- |
 | [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
 
 ## About
