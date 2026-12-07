@@ -42,6 +42,7 @@
 | [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
 | [0486-predict-the-winner](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0486-predict-the-winner) |
 | [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
+| [0638-shopping-offers](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0638-shopping-offers) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0877-stone-game](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0877-stone-game) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
@@ -69,6 +70,7 @@
 | [0282-expression-add-operators](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0282-expression-add-operators) |
 | [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
 | [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
+| [0638-shopping-offers](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0638-shopping-offers) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0784-letter-case-permutation](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0784-letter-case-permutation) |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0967-numbers-with-same-consecutive-differences) |
@@ -97,6 +99,7 @@
 | ------- |
 | [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
 | [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
+| [0638-shopping-offers](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0638-shopping-offers) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0779-k-th-symbol-in-grammar](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0779-k-th-symbol-in-grammar) |
 | [0784-letter-case-permutation](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0784-letter-case-permutation) |
@@ -111,12 +114,14 @@
 | [0241-different-ways-to-add-parentheses](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
 | [0486-predict-the-winner](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0486-predict-the-winner) |
+| [0638-shopping-offers](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0638-shopping-offers) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0877-stone-game](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0877-stone-game) |
 ## Memoization
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0241-different-ways-to-add-parentheses) |
+| [0638-shopping-offers](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0638-shopping-offers) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Bracket Sequences
 |  |
@@ -149,11 +154,20 @@
 |  |
 | ------- |
 | [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
+| [0638-shopping-offers](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0638-shopping-offers) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Two Pointers
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0638-shopping-offers](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0638-shopping-offers) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0638-shopping-offers](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0638-shopping-offers) |
 <!---LeetCode Topics End-->
 
 ## About
