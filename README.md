@@ -47,6 +47,7 @@
 | [0877-stone-game](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0877-stone-game) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
+| [2305-fair-distribution-of-cookies](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2305-fair-distribution-of-cookies) |
 ## Hash Table
 |  |
 | ------- |
@@ -77,6 +78,7 @@
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
+| [2305-fair-distribution-of-cookies](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2305-fair-distribution-of-cookies) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Algorithm X
 |  |
@@ -104,6 +106,7 @@
 | [0779-k-th-symbol-in-grammar](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0779-k-th-symbol-in-grammar) |
 | [0784-letter-case-permutation](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0784-letter-case-permutation) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
+| [2305-fair-distribution-of-cookies](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2305-fair-distribution-of-cookies) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -117,6 +120,7 @@
 | [0638-shopping-offers](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0638-shopping-offers) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0877-stone-game](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0877-stone-game) |
+| [2305-fair-distribution-of-cookies](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2305-fair-distribution-of-cookies) |
 ## Memoization
 |  |
 | ------- |
@@ -156,6 +160,7 @@
 | [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
 | [0638-shopping-offers](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0638-shopping-offers) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [2305-fair-distribution-of-cookies](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2305-fair-distribution-of-cookies) |
 ## Two Pointers
 |  |
 | ------- |
