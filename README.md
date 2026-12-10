@@ -39,6 +39,7 @@
 | [0051-n-queens](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0051-n-queens) |
 | [0073-set-matrix-zeroes](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0079-word-search) |
+| [0162-find-peak-element](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0162-find-peak-element) |
 | [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
 | [0486-predict-the-winner](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0486-predict-the-winner) |
 | [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
@@ -206,6 +207,10 @@
 |  |
 | ------- |
 | [1947-maximum-compatibility-score-sum](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1947-maximum-compatibility-score-sum) |
+## Binary Search
+|  |
+| ------- |
+| [0162-find-peak-element](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0162-find-peak-element) |
 <!---LeetCode Topics End-->
 
 ## About
