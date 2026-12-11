@@ -40,6 +40,7 @@
 | [0073-set-matrix-zeroes](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0079-word-search) |
 | [0162-find-peak-element](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0162-find-peak-element) |
+| [0238-product-of-array-except-self](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0238-product-of-array-except-self) |
 | [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
 | [0486-predict-the-winner](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0486-predict-the-winner) |
 | [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
@@ -211,6 +212,10 @@
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0162-find-peak-element) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
 
 ## About
