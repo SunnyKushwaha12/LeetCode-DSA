@@ -38,6 +38,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0001-two-sum) |
+| [0033-search-in-rotated-sorted-array](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0051-n-queens](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0051-n-queens) |
 | [0073-set-matrix-zeroes](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0079-word-search) |
@@ -218,6 +219,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0162-find-peak-element) |
 | [0287-find-the-duplicate-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0287-find-the-duplicate-number) |
 ## Prefix Sum
