@@ -46,6 +46,7 @@
 | [0079-word-search](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0079-word-search) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0162-find-peak-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
@@ -228,10 +229,12 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0162-find-peak-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0287-find-the-duplicate-number) |
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Pigeonhole Principle
@@ -246,6 +249,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
 
 ## About
