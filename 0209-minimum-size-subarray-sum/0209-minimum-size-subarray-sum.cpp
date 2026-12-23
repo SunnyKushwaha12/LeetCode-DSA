@@ -12,12 +12,10 @@ public:
 
             while(sum >= target) {
                 ans = min(ans, right - left + 1);
-
                 sum -= nums[left];
                 left++;
             }
         }
-
         return ans == INT_MAX ? 0 : ans;
     }
 };
