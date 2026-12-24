@@ -20,6 +20,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0079-word-search](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0093-restore-ip-addresses) |
+| [0125-valid-palindrome](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0125-valid-palindrome) |
 | [0227-basic-calculator-ii](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0227-basic-calculator-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0282-expression-add-operators](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0282-expression-add-operators) |
@@ -185,6 +186,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0125-valid-palindrome) |
 | [0287-find-the-duplicate-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0287-find-the-duplicate-number) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Knapsack Problem
