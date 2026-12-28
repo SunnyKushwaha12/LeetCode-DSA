@@ -42,6 +42,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0033-search-in-rotated-sorted-array](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0051-n-queens](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0051-n-queens) |
 | [0073-set-matrix-zeroes](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
@@ -175,6 +176,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0680-valid-palindrome-ii](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0680-valid-palindrome-ii) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Bitmask
@@ -188,6 +190,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0125-valid-palindrome) |
 | [0287-find-the-duplicate-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0680-valid-palindrome-ii](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0680-valid-palindrome-ii) |
