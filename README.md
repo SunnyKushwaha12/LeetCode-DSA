@@ -45,6 +45,7 @@
 | [0011-container-with-most-water](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0011-container-with-most-water) |
 | [0033-search-in-rotated-sorted-array](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0051-n-queens](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0079-word-search) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -137,6 +138,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0053-maximum-subarray) |
 | [0241-different-ways-to-add-parentheses](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0473-matchsticks-to-square](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0473-matchsticks-to-square) |
 | [0486-predict-the-winner](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0486-predict-the-winner) |
@@ -259,6 +261,10 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0209-minimum-size-subarray-sum) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
 
 ## About
