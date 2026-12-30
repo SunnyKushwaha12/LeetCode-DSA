@@ -62,6 +62,7 @@
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0877-stone-game](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0877-stone-game) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1470-shuffle-the-array) |
 | [1947-maximum-compatibility-score-sum](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1947-maximum-compatibility-score-sum) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
@@ -76,6 +77,7 @@
 | [0491-non-decreasing-subsequences](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0560-subarray-sum-equals-k](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0645-set-mismatch) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1593-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1593-split-a-string-into-the-max-number-of-unique-substrings) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
 ## Matrix
@@ -272,6 +274,11 @@
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0645-set-mismatch) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
 
 ## About
