@@ -37,6 +37,7 @@
 | ------- |
 | [0227-basic-calculator-ii](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0227-basic-calculator-ii) |
 | [0394-decode-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0394-decode-string) |
+| [1441-build-an-array-with-stack-operations](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Array
 |  |
@@ -64,6 +65,7 @@
 | [0877-stone-game](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0877-stone-game) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1441-build-an-array-with-stack-operations](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1470-shuffle-the-array) |
 | [1947-maximum-compatibility-score-sum](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1947-maximum-compatibility-score-sum) |
 | [1980-find-unique-binary-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1980-find-unique-binary-string) |
@@ -281,6 +283,10 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Simulation
+|  |
+| ------- |
+| [1441-build-an-array-with-stack-operations](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1441-build-an-array-with-stack-operations) |
 <!---LeetCode Topics End-->
 
 ## About
