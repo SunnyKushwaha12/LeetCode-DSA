@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0060-permutation-sequence](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0060-permutation-sequence) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0227-basic-calculator-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0282-expression-add-operators](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0282-expression-add-operators) |
@@ -35,6 +36,7 @@
 ## Stack
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0227-basic-calculator-ii) |
 | [0394-decode-string](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0394-decode-string) |
 | [1441-build-an-array-with-stack-operations](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/1441-build-an-array-with-stack-operations) |
@@ -49,6 +51,7 @@
 | [0053-maximum-subarray](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0079-word-search) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/SunnyKushwaha12/LeetCode-DSA/tree/master/0209-minimum-size-subarray-sum) |
